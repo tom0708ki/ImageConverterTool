@@ -1,0 +1,18 @@
+{
+  "language": "ja",
+  "theme": "dark",
+  "output_dir": "",
+  "output_format": "jpg",
+  "resize_mode": "original",
+  "width": "",
+  "height": "",
+  "keep_aspect_ratio": true,
+  "quality": 85,
+  "prefix": "",
+  "suffix": "",
+  "recent_files": [],
+  "last_open_dir": "",
+  "window_width": 1320,
+  "window_height": 900,
+  "max_workers": 8
+}
